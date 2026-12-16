@@ -153,12 +153,12 @@ function LoginForm() {
 
         {/* Quick Demo Helper Box */}
         <div className="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-850/60 -mx-6 sm:-mx-8 -mb-6 sm:-mb-8 p-4 rounded-b-xl flex items-center justify-between text-xs">
-          <div className="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+          {/* <div className="flex items-center gap-2 text-slate-500 dark:text-slate-400">
             <FiShield className="text-brand-600 text-sm" />
             <span>
               Demo Admin: <code className="font-mono font-bold text-slate-700 dark:text-slate-300">admin@example.com</code>
             </span>
-          </div>
+          </div> */}
           <button
             type="button"
             onClick={fillDemoCreds}
