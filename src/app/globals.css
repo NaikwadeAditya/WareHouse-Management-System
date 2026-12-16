@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --app-background: #F8FAFC;
+  --surface: #FFFFFF;
+  --surface-muted: #F1F5F9;
+  --foreground: #0F172A;
+  --muted-foreground: #475569;
+  --border: #E2E8F0;
+  --primary: #1E3A8A;
+}
+
+html, body { min-height: 100%; }
+body {
+  color: var(--foreground);
+  background: var(--app-background);
+  font-feature-settings: 'cv02','cv03','cv04','cv11';
+  font-variant-numeric: tabular-nums;
+}
+button, input, select, textarea { font: inherit; }
+button { transition: background-color .15s ease, border-color .15s ease, color .15s ease; }
+input:focus, select:focus, textarea:focus { outline: 2px solid rgba(30,58,138,.18); outline-offset: 1px; border-color: #1E3A8A !important; }
+
+/* Dark workspace palette: graphite navy surfaces, calm slate text, and restrained blue actions. */
+.dark {
+  color-scheme: dark;
+  --app-background: #0B1220;
+  --surface: #111C2E;
+  --surface-muted: #172438;
+  --foreground: #E7EDF6;
+  --muted-foreground: #A3B1C4;
+  --border: #29384D;
+  --primary: #4266B0;
+}
+.dark body { color: var(--foreground); background: var(--app-background); }
+
+/* Main application canvas and common surface utilities. */
+.dark .bg-white,
+.dark [class*="bg-[#FFFFFF]"],
+.dark [class*="bg-white/"] { background-color: var(--surface) !important; }
+.dark .bg-slate-50,
+.dark .bg-slate-100,
+.dark [class*="bg-[#F8FAFC]"] { background-color: var(--app-background) !important; }
+.dark .bg-slate-200,
+.dark .bg-slate-300 { background-color: var(--surface-muted) !important; }
+.dark .bg-slate-800,
+.dark .bg-slate-850 { background-color: #1A2940 !important; }
+.dark .bg-slate-900 { background-color: #111C2E !important; }
+.dark .bg-slate-950 { background-color: #0B1220 !important; }
+.dark [class*="bg-[#F1F5F9]"],
+.dark [class*="bg-[#F8FAFC]"] { background-color: var(--app-background) !important; }
+
+/* Explicit light palette colours used in the updated screens. */
+.dark [class*="bg-[#FFFFFF]"],
+.dark [class*="bg-[#fff]"] { background-color: var(--surface) !important; }
+.dark [class*="bg-[#F8FAFC]"],
+.dark [class*="bg-[#F1F5F9]"] { background-color: var(--app-background) !important; }
+.dark [class*="bg-[#1E3A8A]"],
+.dark [class*="bg-[#172F70]"] { background-color: #31569F !important; }
+.dark [class*="hover\:bg-[#172F70]"]:hover { background-color: #3C64B5 !important; }
+
+/* Text hierarchy: near-white for primary content and cool slate for supporting labels. */
+.dark .text-slate-950,
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-700,
+.dark [class*="text-[#0F172A]"],
+.dark [class*="text-[#1E293B]"] { color: #E7EDF6 !important; }
+.dark .text-slate-600,
+.dark .text-slate-500,
+.dark .text-slate-400,
+.dark [class*="text-[#475569]"],
+.dark [class*="text-[#64748B]"] { color: #A3B1C4 !important; }
+.dark .text-white { color: #F8FAFC !important; }
+.dark [class*="text-[#1E3A8A]"] { color: #A9C2FF !important; }
+
+/* Borders, separators, inputs, and table structure. */
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-slate-300,
+.dark .border-slate-700,
+.dark .border-slate-800,
+.dark [class*="border-[#E2E8F0]"],
+.dark [class*="border-[#CBD5E1]"] { border-color: var(--border) !important; }
+.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-slate-700 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-slate-800 > :not([hidden]) ~ :not([hidden]) { border-color: var(--border) !important; }
+.dark input,
+.dark select,
+.dark textarea { color: #E7EDF6; background-color: #101B2C; border-color: #34445B; }
+.dark input::placeholder,
+.dark textarea::placeholder { color: #8191A8; }
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus { outline-color: rgba(110, 153, 235, .28); border-color: #6B91D8 !important; }
+.dark option { color: #E7EDF6; background: #111C2E; }
+
+/* Keep semantic stock states readable, with subdued dark-mode fills. */
+.dark [class*="bg-[#DCFCE7]"] { background-color: #123B30 !important; }
+.dark [class*="text-[#166534]"] { color: #86D7B0 !important; }
+.dark [class*="bg-[#FEF3C7]"] { background-color: #45351B !important; }
+.dark [class*="text-[#92400E]"] { color: #F3C875 !important; }
+.dark [class*="bg-[#FEE2E2]"] { background-color: #48242B !important; }
+.dark [class*="text-[#991B1B]"] { color: #F2A0A7 !important; }
+.dark [class*="bg-[#E0E7FF]"] { background-color: #27365B !important; }
+.dark [class*="text-[#3730A3]"] { color: #B7C5FF !important; }
+.dark [class*="border-[#DCFCE7]"],
+.dark [class*="border-[#FEF3C7]"],
+.dark [class*="border-[#FEE2E2]"],
+.dark [class*="border-[#E0E7FF]"] { border-color: #3A4A61 !important; }
+
+/* Hover and overlay details. */
+.dark .hover\:bg-slate-50:hover,
+.dark .hover\:bg-slate-100:hover { background-color: #1A2940 !important; }
+.dark .hover\:bg-slate-800:hover { background-color: #263750 !important; }
+.dark .hover\:text-slate-900:hover,
+.dark .hover\:text-white:hover { color: #FFFFFF !important; }
+.dark .shadow-sm,
+.dark .shadow-xs,
+.dark .shadow,
+.dark .shadow-md { box-shadow: none !important; }
+.dark ::-webkit-scrollbar-thumb { background: #3A4A61; }
+.dark ::-webkit-scrollbar-thumb:hover { background: #52647D; }
+
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+
+/* Small refinements for dashboard chart grids and translucent table headers. */
+.dark [class*="bg-slate-50/"] { background-color: #152237 !important; }
+.dark .recharts-cartesian-grid line { stroke: #29384D !important; }
+.dark .recharts-cartesian-axis line { stroke: #34445B !important; }
+.dark .recharts-cartesian-axis-tick-value { fill: #A3B1C4 !important; }
+.dark .recharts-legend-item-text { color: #C2CDDA !important; }
