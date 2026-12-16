@@ -1,0 +1,17 @@
+1. Improve the Login with Google Functionality.
+2. Improve the Coloring of Overall Website.
+3. Add the Mail Functionality if Possible.
+4. Make the State of OAuth to Production Instead of Testing, So that AnyOne Can Login thrugh there Respective Emails.
+5. After Increasing or Decreasing the Stock of Product the Admin Should Receive the Message Or Notification Like On Employees Behaviour.
+6. Important testing checklist
+- OAuth -> Authentication like Login through the Google.
+- [x] Admin can create, edit and delete products.
+- [x] Employee cannot create, edit or delete products.
+- [x] Employee can increase and reduce stock.
+- [x] Employee can view stock history.
+- [x] Admin can create, edit and delete categories.
+- [x] Employee can only view categories.
+- [x] Employee cannot access Employee Management.
+- [x] Employee cannot call Admin-only APIs directly.  -> THis are the key Points Learned in this Project and test held.
+7. Ask the Gpt How Can Change the Demo Id and Pass of the Admin and What Do I Have to Change.
+8. Add the Functionality of Deleting the Employee Account via Admin.
