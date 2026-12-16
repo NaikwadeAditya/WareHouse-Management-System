@@ -196,7 +196,7 @@ export default function ProductsPage() {
             </span>
           </div>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-            Complete CRUD, live stock adjustment, warehouse audit trail and automated status triggers.
+            Complete live stock adjustment, warehouse audit trail and automated status triggers designed for Managing the Product's.
           </p>
         </div>
 
